@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="孫于晞｜個人電子名片" />
+  <title>孫于晞 — Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Noto+Serif+TC:wght@400;500;600;700;900&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <aside class="deck-nav" aria-label="簡報頁面導覽">
+    <a class="active" href="#top"><span>01</span><i></i></a>
+    <a href="#about"><span>02</span><i></i></a>
+    <a href="#story"><span>03</span><i></i></a>
+    <a href="#contact"><span>04</span><i></i></a>
+  </aside>
+
+  <header class="nav shell">
+    <a class="brand" href="#top" aria-label="回到首頁">S<span>YH</span></a>
+    <nav aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#story" data-i18n="navStory">軌跡</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="controls">
+      <button class="icon-btn theme-toggle" aria-label="切換深淺色主題"><span class="sun">☼</span><span class="moon">☾</span></button>
+      <button class="lang-toggle" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span></span><span data-i18n="heroEyebrow">PERSONAL FREQUENCY / 01</span></p>
+        <h1 class="hero-title" aria-label="孫于晞 Athena Sun Yu-Shi">
+          <span class="line"><span data-i18n="nameZh">孫于晞</span></span>
+          <span class="line accent"><span>Sun <i>Yu-Shi</i></span></span>
+        </h1>
+        <p class="intro reveal" data-i18n="heroIntro">台北醫學大學藥學系英語組一年級。<br>在科學與旋律之間，勇敢探索每一種可能。</p>
+        <div class="hero-actions reveal">
+          <a href="#about" class="round-link"><span data-i18n="explore">探索我的宇宙</span><b>↓</b></a>
+          <p class="microcopy" data-i18n="heroMicro">CURIOUS BY NATURE<br>UNBOUND BY DESIGN</p>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="抽象人物視覺">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="paper-swatch swatch-blue">SPEAK<br>WIDER</div><div class="paper-swatch swatch-cream">26<br><small>SUMMER</small></div>
+        <span class="music-note note-a">♫</span><span class="music-note note-b">𝄞</span><span class="music-note note-c">♪</span><span class="music-note note-d">♩</span>
+        <div class="star star-a">✦</div><div class="star star-b">✦</div><div class="star star-c">✧</div>
+        <div class="portrait-card">
+          <svg class="girl-illustration" viewBox="0 0 360 470" role="img" aria-label="日系長捲黑髮女孩插畫" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c8d4c0"/><stop offset=".52" stop-color="#4f8094"/><stop offset="1" stop-color="#102b42"/></linearGradient>
+              <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e16"/><stop offset=".43" stop-color="#273746"/><stop offset=".7" stop-color="#080c13"/><stop offset="1" stop-color="#425866"/></linearGradient>
+              <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6d8b6"/><stop offset="1" stop-color="#c98368"/></linearGradient>
+              <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="5" dy="8" stdDeviation="6" flood-color="#00111e" flood-opacity=".35"/></filter>
+            </defs>
+            <rect width="360" height="470" fill="url(#sky)"/>
+            <circle cx="293" cy="64" r="72" fill="#e7d6ad" opacity=".66"/>
+            <path d="M0 352C67 310 91 345 141 330s69-67 132-38c37 17 51 8 87-13v191H0Z" fill="#153a50" opacity=".77"/>
+            <g opacity=".38" fill="none" stroke="#f2e9d8" stroke-width="1"><path d="M19 74h77M19 83h77M19 92h77M19 101h58"/><path d="M36 69v37M54 69v37M72 69v37"/></g>
+            <g filter="url(#shadow)">
+              <path d="M77 460c-19-71-8-161 16-217 12-29 25-54 55-67 58-25 123 2 140 63 18 65 24 148-5 221Z" fill="url(#hair)"/>
+              <path d="M102 230c-18 55-21 127-5 180 7 23-15 38-30 20-28-35-32-131-5-190 14-31 38-51 58-59" fill="url(#hair)"/>
+              <path d="M258 214c32 39 42 99 30 166-6 34-29 76-43 49-7-14 11-43 8-74-3-58-17-96-31-119" fill="url(#hair)"/>
+              <path d="M119 158c3-61 36-100 82-100 55 0 85 49 72 113-7 37-29 89-70 95-46 7-87-47-84-108Z" fill="url(#skin)"/>
+              <path d="M116 155c-2-59 31-104 83-104 51 0 82 41 76 103-22-18-45-44-58-72-32 42-64 57-101 73Z" fill="url(#hair)"/>
+              <path d="M125 141c12-18 17-53 28-67 18 30 39 44 64 54-31 21-67 26-92 13Z" fill="#111b26"/>
+              <path d="M142 175q14-10 28 0" fill="none" stroke="#26323b" stroke-width="3" stroke-linecap="round"/><path d="M219 175q14-10 28 0" fill="none" stroke="#26323b" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="158" cy="184" rx="5" ry="7" fill="#24313a"/><ellipse cx="234" cy="184" rx="5" ry="7" fill="#24313a"/><circle cx="160" cy="181" r="1.6" fill="#fff"/><circle cx="236" cy="181" r="1.6" fill="#fff"/>
+              <path d="M191 186l-4 21 7 1" fill="none" stroke="#bc725f" stroke-width="2" stroke-linecap="round"/><path d="M178 225q15 10 31-1" fill="none" stroke="#a95559" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="145" cy="211" rx="16" ry="7" fill="#df8d7e" opacity=".25"/><ellipse cx="243" cy="211" rx="16" ry="7" fill="#df8d7e" opacity=".25"/>
+              <path d="M166 243h52v52h-52z" fill="url(#skin)"/>
+              <path d="M96 470c3-90 35-145 94-145 64 0 103 56 109 145Z" fill="#ecdfc8"/>
+              <path d="M113 470c7-83 39-127 77-127 42 0 76 44 88 127Z" fill="#183b54"/>
+              <path d="M164 332l27 54 27-54-27-13Z" fill="#f7ecd8"/><path d="M191 386v84" stroke="#d59a7a" stroke-width="3" stroke-dasharray="4 5"/>
+              <path d="M82 278c-14 55-10 129 14 167M102 279c-10 63-5 109 9 145M269 272c17 48 16 111-6 167M249 281c13 52 8 103-7 140" fill="none" stroke="#70818b" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+            </g>
+            <text x="19" y="423" fill="#f5ead9" font-family="serif" font-size="25" font-style="italic">quietly</text><text x="20" y="445" fill="#f5ead9" font-family="monospace" font-size="8" letter-spacing="2">MAKE YOUR OWN MUSIC</text>
+            <text x="316" y="449" fill="#f5ead9" font-family="monospace" font-size="9">A / S</text>
+          </svg>
+        </div>
+        <p class="art-caption">THE <em>BRAVE</em><br>BEGINNER</p>
+      </div>
+      <div class="scroll-mark"><span data-i18n="scroll">SCROLL TO DISCOVER</span><i></i></div>
+    </section>
+
+    <section id="about" class="about section shell">
+      <div class="section-head split-reveal">
+        <p class="eyebrow"><span></span><span data-i18n="aboutKicker">02 / ABOUT ME</span></p>
+        <h2 data-i18n="aboutTitle">不為自己<br><em>設限。</em></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead fade-up" data-i18n="aboutLead">我相信人生不是一條預設好的路，而是一張等待譜寫的樂譜。求知、創作、出發——每一件事都是讓我更靠近自己的方式。</p>
+        <div class="qualities">
+          <article class="quality fade-up"><span>01</span><h3 data-i18n="q1Title">勇於嘗試</h3><p data-i18n="q1Text">把未知當成邀請函，在新體驗裡找到新的自己。</p></article>
+          <article class="quality fade-up"><span>02</span><h3 data-i18n="q2Title">細膩共感</h3><p data-i18n="q2Text">用觀察感受世界，也用真誠回應身邊的人。</p></article>
+          <article class="quality fade-up"><span>03</span><h3 data-i18n="q3Title">持續創作</h3><p data-i18n="q3Text">讓腦中的旋律、字句與靈感，慢慢長成作品。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="interests">
+      <div class="interests-inner shell">
+        <div class="instrument instrument-guitar tilt-card"><div class="guitar-neck"></div><div class="guitar-body"></div></div>
+        <div class="interest-copy fade-up"><p class="eyebrow"><span></span><span data-i18n="interestKicker">03 / PLAY & CREATE</span></p><h2 data-i18n="interestTitle">把日常<br>彈成一首歌。</h2><p data-i18n="interestText">吉他與鋼琴是我的兩種語言。偶爾寫詞、偶爾譜曲，把那些說不出口的心情，留在一段旋律裡。</p><div class="language-note"><span>LANGUAGE<br>& CULTURE</span><p data-i18n="languageNote">我也喜歡學習語言；每多理解一種語言，就像多了一扇走進當地文化的窗。</p></div></div>
+        <div class="instrument instrument-piano tilt-card"><div class="keys"></div></div>
+      </div>
+    </section>
+
+    <section id="story" class="story section shell">
+      <div class="story-top"><p class="eyebrow"><span></span><span data-i18n="storyKicker">04 / SMALL WINS, BIG WORLD</span></p><p class="story-quote" data-i18n="storyQuote">「我想把每一次抵達，都當成下一次出發。」</p></div>
+      <article class="milestone fade-up">
+        <div class="milestone-no">01</div><div class="milestone-year">2025</div>
+        <div><h2 data-i18n="mileTitle">從校前 1%<br>走進大學。</h2><p data-i18n="mileText">透過繁星計畫，以校排名前 1% 的成績錄取台北醫學大學。這不是終點，而是我選擇繼續好奇、繼續努力的起點。</p></div>
+        <div class="stamp">TOP<br><b>1%</b></div>
+      </article>
+      <article class="milestone cebu fade-up">
+        <div class="milestone-no">02</div><div class="milestone-year">2026</div>
+        <div><h2 data-i18n="cebuTitle">一個月，<br>一座海島的課。</h2><p data-i18n="cebuText">大學錄取後，前往菲律賓宿霧遊學一個月。在英語課堂、海風與陌生的街道中，學會用更開闊的眼睛看世界。</p></div>
+        <div class="postcard"><span>CEBU</span><i>16°</i></div>
+      </article>
+      <article class="milestone oceania fade-up">
+        <div class="milestone-no">03</div><div class="milestone-year">2026</div>
+        <div><h2 data-i18n="oceaniaTitle">32 天，<br>把世界讀得更近。</h2><p data-i18n="oceaniaText">今年暑假，和媽媽前往紐西蘭與澳洲墨爾本旅行 32 天。從不同口音、街景與生活節奏裡，感受語言背後真正鮮活的文化。</p></div>
+        <div class="travel-tags"><span>NZ</span><span>MEL</span><b>32</b></div>
+      </article>
+    </section>
+
+    <section id="contact" class="contact shell">
+      <div class="contact-glow"></div>
+      <p class="eyebrow"><span></span><span data-i18n="contactKicker">05 / LET'S CONNECT</span></p>
+      <h2 data-i18n="contactTitle">下一段故事，<br><em>一起寫嗎？</em></h2>
+      <a class="ig-link magnetic" href="https://www.instagram.com/shi_cc_athena" target="_blank" rel="noreferrer"><span>IG</span><strong>@shi_cc_athena</strong><b>↗</b></a>
+      <p class="contact-note" data-i18n="contactNote">歡迎聊聊音樂、旅行、校園生活，或任何讓你眼睛發亮的事。</p>
+      <footer><span>© 2026 SUN YU-HSI</span><span data-i18n="footer">DESIGNED WITH CURIOSITY</span></footer>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
